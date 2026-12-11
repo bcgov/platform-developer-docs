@@ -109,7 +109,7 @@ Don't overlook your application source code and relevant resources from BCGov Gi
 * Archive all your GitHub repositories from the following GitHub Organizations:
   * [bcgov](https://github.com/bcgov)
   * [bcgov-c](https://github.com/bcgov-c)
-* If you have any GitHub Actions or Webhook set up, be sure to disable them. Archiving a repo does **not** stop or disable the existing GitHub Actions workflows.
+* If you have any GitHub Webhook set up, be sure to disable them. 
 * Delete GitHub Teams if you have created any. Also request to [remove GitHub Organization access](https://github.com/bcgov/devops-requests) for team members that do not need access to the OpenShift platform.
 
 ### Delete persistent volumes
