@@ -76,7 +76,7 @@ Example:
 - **Dependency 3 (External API)**: 98% uptime (Low criticality, weight = 0.2)
 
 ```
-Calculation: (0.999 * 0.8) + (0.999 * 0.5) + (0.98 * 0.2) = 0.8992 + 0.4995 + 0.196 = 0.8947 (or 89.47%)
+Calculation: ((0.999 * 0.8) + (0.999 * 0.5) + (0.98 * 0.2)) * (1 / (0.8 + 0.5 + 0.2)) = (0.7992 + 0.4995 + 0.196) * (1 / 1.5) = 1.4947 * 0.6667 = 0.9965 (or 99.65%)
 ```
 Additional Considerations
 - **Monitoring and Historical Data**: Review historical performance to set realistic targets.
