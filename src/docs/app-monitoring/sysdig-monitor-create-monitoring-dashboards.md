@@ -64,7 +64,7 @@ If you're familiar with [advanced PromQL queries](./sysdig-monitor-set-up-advanc
 1. Click on `Add Panel` from the top-right corner of the dashboard
 2. Fill in the metrics query in the panel configuration
 
-Platform team also provides two dashboard templates to help you start quickly: [Platform dashboard templates (Resource Utilization & Workload Stability)](./sysdig-platform-dashboard-templates.md).
+Platform team also provides two dashboard templates to help you start quickly: [Platform dashboard templates (Resource Utilization & Workload Stability)](./sysdig-startup-dashboard-template.md).
 
 ## Sysdig Advisor Namespace overview
 

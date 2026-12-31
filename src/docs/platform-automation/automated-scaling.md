@@ -46,7 +46,7 @@ Emails are sent to the Product Owner and Technical Leads registered for the Prod
 
 The tool monitors the `lastUpdateTime` in the `Progressing` section of the `status` field in Deployment or DeploymentConfig. If this timestamp is nearing one year but hasn't crossed that threshold, it triggers a warning email. For deployments handled by ArgoCD, an email prompts action since ArgoCD might scale it back up after the tool has scaled it down. For deployments not managed by ArgoCD and with a timestamp exceeding one year, the tool scales down the replicas to zero and sends an email notification.
 
-You can verify the timestamp on your deployment in the YAML under `status`. It's essential to note that the tool specifically checks the `Processing` type condition. Other conditions, such as `Available`, don't indicate updates in the pods but merely track the last time pods were restarted.
+You can verify the timestamp on your deployment in the YAML under `status`. It's essential to note that the tool specifically checks the `Progressing` type condition. Other conditions, such as `Available`, don't indicate updates in the pods but merely track the last time pods were restarted.
 
 ```yaml
 conditions:

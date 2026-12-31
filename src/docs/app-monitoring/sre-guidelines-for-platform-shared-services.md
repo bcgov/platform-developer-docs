@@ -104,7 +104,7 @@ The Platform Services Registry has the following monitoring standards built base
 - **Reason**: Users rely on the system to seamlessly provision products. A high success rate ensures the reliability of the registry's provisioning functionality
 
 
-Read more about [SLI monitoring setup and available tools]((../app-monitoring/guidelines-for-sli-and-monitoring.md)
+Read more about [SLI monitoring setup and available tools](../app-monitoring/guidelines-for-sli-and-monitoring.md)
 
 ## Service Level Agreement (SLA)
 
@@ -178,7 +178,7 @@ It's important to decide how long you'll measure the error budget. This could be
 
 Monthly Calculation Example:
 ```
-Total minutes in a month = 43,800 minutes (assuming 30 days per month)
+Total minutes in a month = 43,800 minutes (on average in years with 365 days)
 Allowed downtime = 5% of 43,800 = 2,190 minutes per month
 ```
 
