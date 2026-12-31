@@ -39,7 +39,7 @@ An individual container image is made of layers. This allows for some layers to 
 
 A tag is a pointer to a specific image. It gives a human readable name to a SHA256 has of an image. In OCP, tags keep a revision history of the SHA256s used under that tag name. When pods are created from other objects like Deployments or StatefulSets, the image tag in the spec is changed into a fully resolved SHA256.
 
-There is a pruning script that runs in the evenings. It will remove all but the most recent 3 revisions of a tag, unless those revisions are less than 96 hours old.
+There is a pruning script that runs in the evenings. Please refer to the [Pruning](../platform-automation/pruning.md) documentation for more details.
 
 ### Image Stream
 
